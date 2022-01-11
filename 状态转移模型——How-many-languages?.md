@@ -28,3 +28,15 @@ As for **native speakers:**
 * 学习（native/non-native speaker of A->non-native speaker of B）
 
 ### N=2 Model
+根据上述可以发生状态转移的几种情况，建立状态转移模型，先绘制出状态转移图：\
+![屏幕截图 2022-01-11 232354.png](https://s2.loli.net/2022/01/11/vlGNcY5ZsT2U7Fr.png)\
+其中：
+* Y_1，Y_2：the number of native speakers of language 1 and 2
+* y_1，y_2：the number of non-native speakers of language 1 and 2
+* α_11，α_22：the annual birth rate of native speakers of language 1 and 2
+* β_11，β_22：the annual death rate of native speakers of language 1 and 2
+* β_33，β_44：the annual death rate of non-native speakers of language 1 and 2
+* α_13，α_24：the ratio of non-native speakers of language 1(2) giving birth to native speakers of language 1(2)
+* γ_41，γ_32：the ratio of native speakers of language 1(2) learn to speak 2(1)
+
+
